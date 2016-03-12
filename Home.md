@@ -46,17 +46,33 @@ waypoints(am besten direkt in der mongodb eintragen):
 
 New coordinates: Josefswiese
 
-[ { 
-"lng": 8.521045, "lat": 47.384985, "type":"" },
+{
+    "_id": ObjectId("56e3cfbc643296d7093f18f7"),
+    "organisator": ObjectId("56e3cc83643296d7093f18f5"),
+    "created": ISODate("2016-03-12T08:13:48.071Z"),
+    "waypoints": [ { 
+"lng": 8.520990, "lat": 47.384906, "type":"" },
 
- { "lng": 8.521861, "lat": 47.385953, "type":"eat" }, 
+ { "lng": 8.521571, "lat": 47.385693, "type":"eat" }, 
 
- { "lng": 8.524092, "lat": 47.384958, "type":"" }, 
+ { "lng": 8.523014, "lat": 47.386019, "type":"" }, 
 
- { "lng": 8.524886, "lat": 47.385982, "type":"medi" }, 
+ { "lng": 8.523282, "lat": 47.385272, "type":"medi" }, 
 
- { "lng": 8.523438, "lat": 47.386651, "type":"" }, 
+ { "lng": 8.523934, "lat": 47.385069, "type":"" }, 
 
- { "lng": 8.522022, "lat": 47.386048, "type":"eat" }, 
+ { "lng": 8.524532, "lat": 47.385423, "type":"eat" }, 
 
- { "lng": 8.520702, "lat": 47.384951, "type":"" } ]
+ { "lng": 8.524379, "lat": 47.386227, "type":"" }, 
+
+ { "lng": 8.523186, "lat": 47.386735, "type":"" }, 
+
+ { "lng": 8.521831, "lat": 47.386224, "type":"" }, 
+
+ { "lng": 8.520724, "lat": 47.384994, "type":"" } ],
+    "dateTo": "12.03.2016",
+    "dateFrom": "12.03.2016",
+    "place": "Zürich/Josefswiese",
+    "name": "The ipt-Hack-A-Ton Run",
+    "__v": 0
+}
