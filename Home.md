@@ -2,7 +2,7 @@ Welcome to the rennmeister wiki!
 
 
 Some useful stuff:
-
+http://www.latlong.net/
 waypoints(am besten direkt in der mongodb eintragen):
 
 [
